@@ -4,4 +4,4 @@ After going through the video I felt that the Fourier series is an example of Mo
 
 After going through the 3blue1brown video, you will get fair idea about the Fourier series and, importantly, how summing up number of exponentials terms with different frequencies will result in approximation of a function. 
 
-The key take away  from the video is the Linear Algebraic notion of the series sum. That helped in finalising the fundamental type required , that is a 2D vector or a 2D Point. Adding vector addition and multiplication operations are  enough to make it work with std::accumulate.  
+The key take away  from the video is the Linear Algebraic notion of the series sum. That helped in finalising the fundamental type required , that is a 2D vector or a 2D Point. Adding vector addition and multiplication operations are  sufficient to make it work with std::accumulate.  
